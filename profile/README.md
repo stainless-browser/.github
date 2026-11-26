@@ -1,6 +1,8 @@
 # Stainless
 
-Stainless is built in the open by [Synctune Open](https://github.com/synctune-open), a branch of [Synctune](https://github.com/synctune-io), focused on a browser that stays yours. Stainless is a free, Chromium-based browser for developers, agent builders and privacy-conscious people: the web without ads, sponsored placements, behavioral tracking or a mandatory account.
+Stainless is built in the open by [Synctune Open](https://github.com/synctune-open), a branch of [Synctune](https://github.com/synctune-io), focused on a browser that stays yours. 
+
+Stainless is a free, Chromium-based browser for developers, agent builders and privacy-conscious people: the web without ads, sponsored placements, behavioral tracking or a mandatory account.
 
 Website and documentation: [stainless.synctune.it](https://stainless.synctune.it)
 
