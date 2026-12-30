@@ -11,4 +11,5 @@ Website and documentation: [stainless.synctune.it](https://stainless.synctune.it
 | Repository | Focus |
 | --- | --- |
 | [stainless](https://github.com/stainless-browser/stainless) | The Stainless browser: real Chromium built from a pinned revision with Google's built-in services removed and an opt-in updater. Unsigned previews for Apple silicon Macs. |
+| [stainless-searxng](https://github.com/stainless-browser/stainless-searxng) | A way to keep your searches (more) secure and anonymized |
 | [stainless.synctune.it](https://github.com/stainless-browser/stainless.synctune.it) | The Stainless website and documentation. |
